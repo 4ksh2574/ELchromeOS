@@ -1,0 +1,2 @@
+-keep class com.googlebook.launcher.** { *; }
+-dontwarn android.app.ActivityOptions

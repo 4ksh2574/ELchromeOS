@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Googlebook OS Launcher</string>
+    <string name="magic_pointer_channel_name">Magic Pointer Overlay</string>
+    <string name="window_chrome_channel_name">Desktop Window Chrome</string>
+</resources>
